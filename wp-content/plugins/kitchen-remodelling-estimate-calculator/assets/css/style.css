@@ -1,0 +1,65 @@
+
+
+
+.calculator-section
+{
+    padding: 60px 30px;
+    margin: 20px 0px;
+    background-color: #f2f2f2;
+}
+
+.calculator-form .form-label
+{
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}
+.calculator-form .form-control{
+font-size: 14px;
+    background-color: #f2f2f2;
+    border-radius: 0;
+    box-shadow: inherit;
+}
+.calculator-estimate
+{
+    text-align: center;
+    border: 2px solid #d9d9d9;
+    background-color: #f2f2f2;
+    margin-top: 30px;
+}
+.calculator-estimate h4{
+    font-size: 33px;
+    font-weight: 700;
+    
+}
+
+.calculator-estimate h4 span{  font-size: 33px;     font-weight: 700;}
+.calculator-estimate p{
+    margin: 0;
+    font-size: 12px;
+}
+.button1{
+    background-color: #000;
+    color: #fff;
+    font-size: 14px;
+    padding: 5px 5px;
+    cursor: pointer;
+    margin-bottom:8px;
+}
+.button2{
+    background-color: #26a649;
+    color: #fff;
+    font-size: 14px;
+    padding: 5px 5px;
+    cursor: pointer;
+   margin-bottom: 8px;
+}
+
+
+
+/* modal start here  */
+
+.custom-modal
+{
+    top: 50px;
+}
